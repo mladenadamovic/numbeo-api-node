@@ -1,0 +1,23 @@
+{
+  "name": "numbeo-api-node",
+  "version": "1.0.0",
+  "description": "Numbeo API Example – Retrieve Cost of Living for a City",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "numbeo",
+    "api",
+    "cost-of-living",
+    "prices"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cli-table3": "^0.6.3",
+    "dotenv": "^16.3.1"
+  }
+}
